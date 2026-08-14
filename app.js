@@ -7,6 +7,7 @@ const message = document.querySelector("#message");
 const userList = document.querySelector("#users");
 
 
+
 // Function to load users from the API
 const loadUsers = async () => {
 
